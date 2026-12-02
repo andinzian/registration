@@ -3,44 +3,106 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styl.css">
     <title>registration form</title>
 </head>
 <body>
-    <div>
-    <h3>Downtown Business Subscription Signup Form</h3> 
-    <p>Share your business and contact details to get signed up</p>  
-    
-    <form class="form">
-        <label>Business Name</label><br><br>
-        <input type="text" required><br><br>
-        <label>Primary Contact</label><br><br>
-        <input type="text" placeholder="First name" required>
-        <input type="text" placeholder="Last name" required><br><br>
-        <label>Your Role at the Business</label><br><br>
-        <input type="text"><br><br>
-        <label>Business Email</label><br><br>
-        <input type="email" placeholder="example@gmail.com"><br><br>
-        <label>Business Phone</label><br><br>
-        <input type="text" placeholder="(000) 000-0000"><br><br>
-        <label>Business Address</label><br><br>
-        <input type="text" style="width: 400px;" placeholder="streeet address"><br><br>
-        <input type="text" style="width: 400px;" placeholder="streeet address line 2"><br><br>
-        <input type="text" style="width: 150px;" placeholder="city">
+    <div class="signup-container">
+        <h3 class="signup-title">Downtown Business Subscription Signup Form</h3>
+        <p class="signup-description">Share your business and contact details to get signed up</p>
 
-        <input type="text" style="width: 150px;" placeholder="state/province">
-        <input type="text" style="width: 150px;" placeholder="postal/zipcode"><br><br>
-        <label>Business Type</label><br><br>
-        <input type="text"><br><br>
-        <label>Business Website or Social Media Link</label><br><br>
-        <input type="url"><br><br>
-        <label>What are you hoping to get from a business serice Subscription</label><br><br>
-        <textarea>
-        <label>Preferred contact method</label><br>
-        <input type="radio">Email<br>
-        <input type="radio">Phone<br><br>
-        <button type="submit" style="background-color: green;">submit signup</button>
-        
-    </form>
+        <form class="signup-form">
+            <div class="form-group">
+                <label class="form-label" for="business-name">Business Name</label>
+                <input class="form-input" id="business-name" name="businessName" type="text" required>
+            </div>
+
+            <fieldset class="form-section">
+                <legend class="form-section-title">Primary Contact</legend>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label class="form-label" for="first-name">First name</label>
+                        <input class="form-input" id="first-name" name="firstName" type="text" placeholder="First name" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="last-name">Last name</label>
+                        <input class="form-input" id="last-name" name="lastName" type="text" placeholder="Last name" required>
+                    </div>
+                </div>
+            </fieldset>
+
+            <div class="form-group">
+                <label class="form-label" for="business-role">Your Role at the Business</label>
+                <input class="form-input" id="business-role" name="businessRole" type="text">
+            </div>
+
+            <div class="form-group">
+                <label class="form-label" for="business-email">Business Email</label>
+                <input class="form-input" id="business-email" name="businessEmail" type="email" placeholder="example@gmail.com">
+            </div>
+
+            <div class="form-group">
+                <label class="form-label" for="business-phone">Business Phone</label>
+                <input class="form-input" id="business-phone" name="businessPhone" type="tel" placeholder="(000) 000-0000">
+            </div>
+
+            <fieldset class="form-section">
+                <legend class="form-section-title">Business Address</legend>
+                <div class="form-group">
+                    <label class="form-label" for="address-line-1">Street address</label>
+                    <input class="form-input" id="address-line-1" name="addressLine1" type="text" placeholder="Street address">
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="address-line-2">Address line 2</label>
+                    <input class="form-input" id="address-line-2" name="addressLine2" type="text" placeholder="Apartment, suite, etc.">
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label class="form-label" for="city">City</label>
+                        <input class="form-input" id="city" name="city" type="text" placeholder="City">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="state">State/province</label>
+                        <input class="form-input" id="state" name="state" type="text" placeholder="State/province">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="postal-code">Postal/ZIP code</label>
+                        <input class="form-input" id="postal-code" name="postalCode" type="text" placeholder="Postal/ZIP code">
+                    </div>
+                </div>
+            </fieldset>
+
+            <div class="form-group">
+                <label class="form-label" for="business-type">Business Type</label>
+                <input class="form-input" id="business-type" name="businessType" type="text">
+            </div>
+
+            <div class="form-group">
+                <label class="form-label" for="business-website">Business Website or Social Media Link</label>
+                <input class="form-input" id="business-website" name="businessWebsite" type="url">
+            </div>
+
+            <div class="form-group">
+                <label class="form-label" for="subscription-goals">What are you hoping to get from a business service subscription?</label>
+                <textarea class="form-textarea" id="subscription-goals" name="subscriptionGoals" rows="6" cols="50"></textarea>
+            </div>
+
+            <fieldset class="form-section">
+                <legend class="form-section-title">Preferred contact method</legend>
+                <div class="form-options">
+                    <label class="form-option" for="contact-email">
+                        <input class="form-radio" id="contact-email" name="preferredContactMethod" type="radio" value="email">
+                        Email
+                    </label>
+                    <label class="form-option" for="contact-phone">
+                        <input class="form-radio" id="contact-phone" name="preferredContactMethod" type="radio" value="phone">
+                        Phone
+                    </label>
+                </div>
+            </fieldset>
+                <br><br>
+            <button class="form-submit" type="submit">Submit signup</button>
+        </form>
     </div>
 </body>
 </html>
