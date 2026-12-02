@@ -1,0 +1,14 @@
+div{
+    margin: 20px;   
+}
+form{
+    background-color: bisque;
+}
+fieldset{
+    border-radius: 1px;
+    border: solid 2px;
+}
+button{
+    background-color: chocolate;
+    margin-left: 220px;
+}
