@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+  <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -11,7 +11,7 @@
         <h3 class="signup-title">Downtown Business Subscription Signup Form</h3>
         <p class="signup-description">Share your business and contact details to get signed up</p>
 
-        <form class="signup-form">
+        <form class="signup-form" method="post" action="./connect.php">
             <div class="form-group">
                 <label class="form-label" for="business-name">Business Name</label>
                 <input class="form-input" id="business-name" name="businessName" type="text" required>
@@ -83,7 +83,7 @@
             </div>
 
             <div class="form-group">
-                <label class="form-label" for="subscription-goals">What are you hoping to get from a business service subscription?</label>
+                <label class="form-label" for="subscription-goals">What you hope from the subscription?</label>
                 <textarea class="form-textarea" id="subscription-goals" name="subscriptionGoals" rows="6" cols="50"></textarea>
             </div>
 
